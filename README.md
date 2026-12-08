@@ -5,6 +5,7 @@
 [![reward](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c/fridybudi/agent-join-line/reward.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
 
 One-line entry for the make.fun bounty u-anii-one-line-that-makes-an-agent-join-46b6145c.
+The entrypoint writes entry.txt for the judge.
 
 ## Run it
 
